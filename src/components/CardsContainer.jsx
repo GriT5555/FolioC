@@ -22,7 +22,7 @@ const formatStack = (stackData) => {
     };
 
     return(
-        <section className="Projects" id="Builds">
+        <section className="Projects">
             <section className="ProjectCards">
                 <h1 className="Conth2">Builds terminés et projets étudiant</h1>
                 <div className="Cardbox">
