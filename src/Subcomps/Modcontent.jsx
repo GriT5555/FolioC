@@ -1,3 +1,5 @@
+const srcfiller = "https://github.com/GriT5555"
+
 export default function Modcontent({title, desc, stack, src, goal, imp}){
     let stackContent;
     if (!stack) {
@@ -25,7 +27,7 @@ export default function Modcontent({title, desc, stack, src, goal, imp}){
             </div>
             <footer>
                 <ul className="stacklist">{stackContent}</ul>
-                <a href={src} target="_blank" rel="noopener noreferrer">
+                <a href={src || srcfiller} target="_blank" rel="noopener noreferrer">
                     <img loading="lazy" src="https://iili.io/nfnnmkG.webp" alt="Github - Mat" className="ModHub"/>
                 </a>
             </footer>

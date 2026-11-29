@@ -12,7 +12,7 @@ export default function Modal({project, onClose}) {
         const handleClose = () => onClose()
         dialog.addEventListener("close", handleClose)
 
-        return() => dialog.removeEventListener("close", handleClose)
+        return () => dialog.removeEventListener("close", handleClose)
     }, [onClose])
 
     const handleBackdropClick = (e) => {
