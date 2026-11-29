@@ -8,7 +8,7 @@ export default function Footer() {
                 <p>
                     © 2026 Mathias LELEU — Tous droits réservés <br/>
                     Ce site a été réalisé à la main et ne collecte aucune données. <br/>
-                    Vous pouvez trouver le code source maintenu a jour sur <a target="_blank" rel="noopener noreferrer" href="https://github.com/GriT5555/FolioC">Github</a> Merci de votre visite, au plaisir ! <br/>
+                    Vous pouvez trouver le code source maintenu à jour sur <a target="_blank" rel="noopener noreferrer" href="https://github.com/GriT5555/FolioC">Github</a> Merci de votre visite, au plaisir ! <br/>
                     Developpé avec React et hébergé chez <a target="_blank" rel="noopener noreferrer" href="https://www.netlify.com/">Netlify</a>
                 </p>
             </div>

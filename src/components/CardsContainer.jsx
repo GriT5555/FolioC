@@ -9,9 +9,6 @@ export default function CardsContainer(){
     const handleOpenModal = (project) => {
         setSelectedProject(project);
     };
-    const handleCloseModal = () => {
-        setSelectedProject(null);
-    };
 
 const formatStack = (stackData) => {
         if (!stackData) return <li>Aucune stack utilisée</li>;
