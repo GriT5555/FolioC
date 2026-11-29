@@ -14,11 +14,11 @@ export default function Modcontent({title, desc, stack, src, goal, imp}){
     return(
         <section className="ModWrap">
             <h1>{title}</h1>
-            <br></br>
+            
             <h2 className="Pgoal">{goal}</h2>
-            <br></br>
+            
             <p>{desc}</p>
-            <br></br>
+            
             <div className="Imp">
                 <img loading="lazy" src="https://iili.io/nor8Dut.png" alt="Questionmark"/>
                 <p>{imp || impContent}</p>

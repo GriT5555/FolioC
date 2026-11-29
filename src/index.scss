@@ -52,11 +52,10 @@ h1, h2 {
   font-family: var(--heading);
   font-weight: 500;
   color: white ;
-
 }
 
 h1 {
-  font-size: 56px;
+  font-size: 42px;
   letter-spacing: -1.68px;
   margin: 0;
   padding: 0;
@@ -204,6 +203,12 @@ code {
           display: flex;
           flex-direction: column;
           width: 50%;
+          .lang{
+            margin-top: 1rem;
+          }
+        }
+        .Jblock > * + *{
+          margin-top: 0.5rem;
         }
       }
       .Intro{
@@ -469,6 +474,9 @@ code {
         width: 100%;
       }
     }
+    .ModWrap > * + * {
+      margin-top: 1rem;
+    }
   }
 }
 
@@ -513,12 +521,16 @@ code {
   .CTAtext{
     font-size:x-large;
   }
+  .CTAtext > * + *{
+    margin-top: 1rem;
+  }
 }
 
 .CTAbtn{
   display: flex;
   flex-direction: row;
   gap: 20px;
+  margin-top: 20px;
   img{
     height: 35px;
     width: 35px;
@@ -564,6 +576,13 @@ code {
         font-size: 1.2em;
       }
     }
+      .Journey{
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        width: 100%;
+        gap: 2rem;
+      }
   }
 
   .Skilldisplay{
