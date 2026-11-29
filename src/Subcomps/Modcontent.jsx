@@ -1,7 +1,7 @@
 export default function Modcontent({title, desc, stack, src, goal, imp}){
     let stackContent;
     if (!stack) {
-        stackContent = <li>Aucune stack utilisé</li>;
+        stackContent = <li>Aucune stack utilisée</li>;
     } else if(Array.isArray(stack)) {
         stackContent = stack.map((tech, i) => <li key={i}>{tech}</li>);
     } else {
