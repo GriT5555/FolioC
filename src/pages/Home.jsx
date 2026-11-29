@@ -12,7 +12,7 @@ export default function Home(){
             <header> 
             <Navbar/>
             </header>
-                <main className="guts">
+                <main className="guts" id="Moi">
                     <section className="Mes">
                         <section className="Prev">
                             <Intro/>

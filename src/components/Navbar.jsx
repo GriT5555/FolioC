@@ -3,7 +3,7 @@ import Logoc from "../Subcomps/logo";
 
 export default function Navbar() {
     return(
-            <nav className="NavBar" >
+            <nav className="NavBar">
                 <Logoc />
                 <div className="btnrow">
                     <NavBtn title="Moi" targetId="Moi"/>
