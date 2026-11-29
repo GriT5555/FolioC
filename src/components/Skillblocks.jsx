@@ -1,7 +1,7 @@
 import Skillpic from "../Subcomps/Skillpic"
-import Data4 from "../fronttech.json"
-import Data5 from "../backtech.json"
-import Data6 from "../futuretech.json"
+import Frontech from "../fronttech.json"
+import Backtech from "../backtech.json"
+import Futuretech from "../futuretech.json"
 
 export default function Skillblocks() {
     return(
@@ -9,7 +9,7 @@ export default function Skillblocks() {
             <h1>Stack utilisée et maîtrisée</h1>
             <section className="Skilldisplay">
                     <section className="Skillblock">
-                    {Data4.map((item, index) => (
+                    {Frontech.map((item, index) => (
                         <Skillpic
                             key={index}
                             display={item.display}
@@ -20,7 +20,7 @@ export default function Skillblocks() {
                     </section>
 
                 <section className="Skillblock" id="InProgress">  
-                    {Data5.map((item, index) => (
+                    {Backtech.map((item, index) => (
                         <Skillpic
                             key={index}
                             display={item.display}
@@ -32,7 +32,7 @@ export default function Skillblocks() {
             </section>
             <h1>Ambitions et loisirs . . .</h1>
             <section className="Skillblock">  
-                    {Data6.map((item, index) => (
+                    {Futuretech.map((item, index) => (
                         <Skillpic
                             key={index}
                             display={item.display}

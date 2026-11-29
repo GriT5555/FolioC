@@ -1,8 +1,8 @@
 import { useState } from "react";
 import Cards from "../Subcomps/Cards";
 import Modal from "./Modal.jsx";
-import Data from "../Projects.json"
-import Data2 from "../wip.json"
+import Projects from "../Projects.json"
+import Wips from "../wip.json"
 
 export default function CardsContainer(){
     const [selectedProject, setSelectedProject] = useState(null);
@@ -26,7 +26,7 @@ const formatStack = (stackData) => {
             <section className="ProjectCards">
                 <h2 className="Conth2">Builds terminés et projets étudiant</h2>
                 <div className="Cardbox">
-                    {Data.map((project) => {
+                    {Projects.map((project) => {
                         const stackcontent=formatStack(project.stack);
                         return(
                             <Cards key={project.id}
@@ -44,7 +44,7 @@ const formatStack = (stackData) => {
             <section className="ProjectCards">
                 <h2 className="Conth2">WIP builds et futurs projets</h2>
                 <div className="Cardbox">
-                    {Data2.map((project2) => {
+                    {Wips.map((project2) => {
                         const stackcontent=formatStack(project2.stack);
                         return(
                             <Cards key={project2.id}
