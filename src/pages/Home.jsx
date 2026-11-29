@@ -20,7 +20,7 @@ export default function Home(){
                         </section>
                         <Skillblocks/>
                     </section> 
-                    <CardsContainer id="Builds"/>
+                    <CardsContainer/>
                     <ContactBlock/>
                 </main>
             <Footer />

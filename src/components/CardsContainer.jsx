@@ -22,9 +22,9 @@ const formatStack = (stackData) => {
     };
 
     return(
-        <section className="Projects">
+        <section className="Projects" id="Builds">
             <section className="ProjectCards">
-                <h1 className="Conth2">Builds terminés et projets étudiant</h1>
+                <h2 className="Conth2">Builds terminés et projets étudiant</h2>
                 <div className="Cardbox">
                     {Data.map((project) => {
                         const stackcontent=formatStack(project.stack);
@@ -42,7 +42,7 @@ const formatStack = (stackData) => {
             </section>
 
             <section className="ProjectCards">
-                <h1 className="Conth2">WIP builds et futurs projets</h1>
+                <h2 className="Conth2">WIP builds et futurs projets</h2>
                 <div className="Cardbox">
                     {Data2.map((project2) => {
                         const stackcontent=formatStack(project2.stack);
