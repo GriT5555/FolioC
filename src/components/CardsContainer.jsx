@@ -39,7 +39,7 @@ const formatStack = (stackData) => {
             </section>
 
             <section className="ProjectCards">
-                <h2 className="Conth2">WIP builds et futurs projets</h2>
+                <h2 className="Conth2">WIP builds et projets en cours</h2>
                 <div className="Cardbox">
                     {Wips.map((project2) => {
                         const stackcontent=formatStack(project2.stack);
