@@ -25,5 +25,36 @@
         ],
         "goal":"Ce projet est essentiellement un outil d'organisation, faisant office de projet d'introduction plus ou moins poussé de Python et de ses packages.",
         "improvement":""
+    },
+    {
+        "id":"32",
+        "title":"Srvey - Web",
+        "cover":"https://iili.io/oCYJH91.webp",
+        "description":"Srvey est promis a être une interface administrateur recceuillant les critiques et requêtes utilisateurs à propos des différentes applications et base de données liées au hub. Il est prévu une hiérarchie des requêtes selon l'urgence du besoin / le profil utilisateurn a l'origine de ces dernieres.",
+        "github":"https://github.com/GriT5555/Srvey",
+        "stack":[
+            "Javascript",
+            "Typescript",
+            "SQL",
+            "Node"
+        ],
+        "goal":"Éviter les pages blanches lorsque l'on pense à améliorer les services que l'on propose, boïte a idée essentiellement nourrie grâce aux feedbacks utilisateurs... si utilisateurs il y a...",
+        "improvement":"En faire une application de bureau stable et rapide en Rust (Srvey - Dekstop)"
+    },
+    {
+        "id":"32",
+        "title":"Srvey - Dekstop",
+        "cover":"https://iili.io/oCaAQQj.webp",
+        "description":"Srvey est promis a être une interface administrateur recceuillant les critiques et requêtes utilisateurs à propos des différentes applications et base de données liées au hub. Il est prévu une hiérarchie des requêtes selon l'urgence du besoin / le profil utilisateurn a l'origine de ces dernieres.",
+        "github":"",
+        "stack":[
+            "Javascript",
+            "Typescript",
+            "SQL",
+            "Rust",
+            "Tauri"
+        ],
+        "goal":"Éviter les pages blanches lorsque l'on pense à améliorer les services que l'on propose, boïte a idée essentiellement nourrie grâce aux feedbacks utilisateurs... si utilisateurs il y a...",
+        "improvement":""
     }
 ]
